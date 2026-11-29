@@ -132,9 +132,10 @@ nav.top .links { display: flex; gap: 28px; flex-wrap: wrap; align-items: center;
 }
 .portrait-wrap img {
   position: absolute;
-  inset: 3%;
-  width: 94%;
-  height: 94%;
+  left: 2.5%;
+  top: 5.5%;
+  width: 95%;
+  height: 95%;
   object-fit: cover;
   object-position: 50% 15%;
   border-radius: 50%;
